@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Wemerson
 
-<!--
-**wemerson-ferreira-martins/wemerson-ferreira-martins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bacharel em Sistemas de Informação, com foco em **Desenvolvimento Full Stack**.
 
-Here are some ideas to get you started:
+## O que estou estudando
+- Node.js, Express e MongoDB
+- JavaScript, HTML e CSS
+- Git e GitHub
+- Inteligência artificial aplicada ao desenvolvimento
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projeto em destaque
+- [mk-apis-star-wars](https://github.com/wemerson-ferreira-martins/mk-apis-star-wars): API REST de personagens de Star Wars com Node.js, Express e MongoDB
+
+## Contato
+- [LinkedIn](https://www.linkedin.com/in/wemerson-ferreira-martins)
